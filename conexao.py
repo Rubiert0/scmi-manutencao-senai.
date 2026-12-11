@@ -1,13 +1,13 @@
 import sqlite3
 import os
 
-
+#erro caso não encontre o equipamento.
 class ErroConexaoDB(Exception):
-    """Erro relacionado à abertura ou utilização do banco de dados."""
 
 
+#faz a conexão e gerencia atráves do SQLITE3
 class ConexaoDB:
-    """Gerencia exclusivamente as conexões com o banco SQLite."""
+    
 
     def __init__(self, caminho=None):
         pasta = os.path.dirname(os.path.abspath(__file__))

@@ -1,13 +1,12 @@
 import sqlite3
 from conexao import ConexaoDB
 
-
+#erro caso não encontre o equipamento.
 class EquipamentoNaoEncontradoError(Exception):
-    """Disparada quando um equipamento não é encontrado."""
+  
 
-
+#executa o CRUD baseado no DAO
 class EquipamentoDAO:
-    """Executa operações CRUD e concentra o acesso aos dados."""
 
     def __init__(self, conexao_db=None):
         self.conexao_db = conexao_db or ConexaoDB()
